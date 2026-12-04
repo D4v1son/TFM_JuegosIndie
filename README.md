@@ -58,7 +58,7 @@ La versión usada en el trabajo se descargó el 10-11-2026 (última actualizaci�
 
 ## Licencia
 
-- **Código:** [elegir, por ejemplo MIT].
+- **Código:** MIT.
 - **Datos:** los del conjunto de Kaggle se rigen por su licencia (MIT); no se redistribuyen aquí.
 
 ## Cita
