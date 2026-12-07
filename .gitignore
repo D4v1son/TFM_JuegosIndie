@@ -1,6 +1,7 @@
 data/
 old/
 *.csv
+!resultados/*.csv
 .env
 __pycache__/
 .ipynb_checkpoints/
